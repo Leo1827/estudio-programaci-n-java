@@ -1,4 +1,4 @@
-package javaPOO_1;
+package AbstractJavaPOO_1;
 
 public abstract class Animal extends AbstractSerVivo {
     @Override
